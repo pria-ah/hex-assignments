@@ -10,7 +10,8 @@ public class Refund {
 
     public boolean validateRefund(Payment payment) {
         if (refundAmount <= 0) {
-            throw new IllegalArgumentException("Refund amount is invalid");
+            throw new IllegalArgumentException("Invalid refund amount");
+
         }
 
         if (refundAmount > payment.getAmount()) {
