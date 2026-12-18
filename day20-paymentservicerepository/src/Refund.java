@@ -7,6 +7,9 @@ public class Refund {
         this.refundId = refundId;
         this.refundAmount = refundAmount;
     }
+    public int getRefundId() {
+    return refundId;
+}
 
     public boolean validateRefund(Payment payment) {
         if (refundAmount <= 0) {
