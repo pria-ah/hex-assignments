@@ -11,7 +11,7 @@ public class Payment {
 
         this.paymentId = paymentId;
         this.amount = amount;
-        this.status = "PENDING";
+        this.status = "PROCESSING";
     }
 
     public int getPaymentId() {
