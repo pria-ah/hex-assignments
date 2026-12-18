@@ -4,7 +4,7 @@ public class Main {
         Payment payment = new Payment(101, 1500);
 
         if (payment.validatePayment()) {
-            System.out.println("Payment validated successfully");
+            System.out.println("Payment completed successfully");
             payment.processPayment();
         }
 
