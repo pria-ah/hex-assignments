@@ -3,7 +3,10 @@ public class Main {
     public static void main(String[] args) {
         Payment payment = new Payment(101, 1500);
 
-        payment.processPayment();
+        if (payment.validatePayment()) {
+            System.out.println("Payment validated successfully");
+            payment.processPayment();
+        }
 
         System.out.println("Payment ID: " + payment.getPaymentId());
         System.out.println("Amount: " + payment.getAmount());

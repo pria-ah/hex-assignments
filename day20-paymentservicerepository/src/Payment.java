@@ -26,6 +26,10 @@ public class Payment {
         return status;
     }
 
+    public boolean validatePayment() {
+        return paymentId > 0 && amount > 0;
+    }
+
     public void processPayment() {
         status = "SUCCESS";
     }
